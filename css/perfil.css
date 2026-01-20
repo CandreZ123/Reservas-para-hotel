@@ -1,0 +1,94 @@
+/* Global */
+
+*{
+    font-family: 'Open Sans', sans-serif;
+}
+
+h1,h2,h3,h4,h5,h5,input,textarea,select,button{
+    font-family: 'PT Serif', serif;
+    font-weight: 100%;
+}
+
+/*=============================================
+INFO-PERFIL
+=============================================*/
+
+.infoPerfil{
+	position: relative;
+	margin-top:-80px;
+}
+
+.infoPerfil .colIzqPerfil{
+	position:relative;
+	margin-top:-170px;
+}
+
+.colIzqPerfil .descripcionPerfil{
+	border-right:1px solid rgb(3, 54, 70);
+}
+
+.colIzqPerfil .descripcionPerfil .card-header a{
+	font-family: 'Open Sans', sans-serif;
+	font-weight: 100;
+	color:rgb(31, 30, 31);
+	font-size:22px;
+	line-height:40px;
+}
+
+.colIzqPerfil .descripcionPerfil ul.card-body{
+	height: 125px !important;
+}
+
+.colIzqPerfil .descripcionPerfil .card ul li{
+	font-family: 'Open Sans', sans-serif;
+	font-weight: 100;
+	color:rgb(44, 44, 44);
+	font-size:18px;
+	line-height:70px;
+	border-top:1px solid rgb(1, 32, 58);
+}
+
+.colDerPerfil{
+	transition:0.3s all;
+}
+
+.colDerPerfil thead{
+	background-color: #909494;
+	line-height:50px;
+	color:rgb(3, 88, 128);
+}
+
+.colDerPerfil thead tr th{
+	font-family: 'Open Sans', sans-serif;
+	font-weight: 100;
+}
+
+.table-striped tbody tr:nth-of-type(odd){
+	background-color: #474747 !important;
+}
+
+.colDerPerfil tbody tr td button{
+	border-radius:100%;
+}
+
+/*=============================================
+TABLET VERTICAL (MD revisamos en 768px hacia abajo)
+=============================================*/
+
+@media (max-width:768px){
+
+	
+	.infoPerfil .colIzqPerfil .cabeceraPerfil{
+		background: black;
+	}
+
+	.table-striped{
+		display:none;
+	}
+
+	.colIzqPerfil .d-flex button{
+		border-radius:100%;
+	}
+
+
+}
